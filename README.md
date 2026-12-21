@@ -1,4 +1,4 @@
-<h1 align="center">Software Engineer @ United States Department of Defense</h1>
+<h1 align="center">Computer Scientist @ United States Department of Defense</h1>
 
 <h2 align="center">Master's Degree in Computer Science</h2>
 
