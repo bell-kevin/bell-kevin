@@ -1,18 +1,16 @@
-<h1 align="center">Computer Scientist @ United States Department of Defense</h1>
+I'm a computer scientist with a master's degree from Weber State University. I build free and open-source software, from a private AI workspace on my own hardware to apps that run entirely in your browser.
 
-<h2 align="center">Master's Degree in Computer Science</h2>
+I work in Go, TypeScript, Python, C, JavaScript and SQL. I love free/libre open-source software, and I'm open to collaborating on almost anything.
+
+The views here are my own and don't represent the Department of Defense.
 
 <!--
 <h3 align="center">I'm a graduate student!</h3>
 -->
 
-- Looking to collaborate on almost anything open-source
-
 <!-- 
 - 🌱 I’m currently learning...
 -->
-
-- Working on my self-hosted private AI workspace on owned Ubuntu hardware
 
 <!-- 
 - ✈️ My plane tracker bot: https://nitter.net/huntsmanjet
@@ -114,8 +112,6 @@ this is an area/something i want to leave commented out for now
 
 
 
-
-I love free/libre open-source software! Most JavaScript running on most websites (including GitHub.com) is NOT open-source software.
 
 
 <!--
