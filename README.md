@@ -1,6 +1,6 @@
 Try a few in your browser: [Ten Thousand](https://bell-kevin.github.io/ten-thousand/), [Nod Along](https://bell-kevin.github.io/nod-along/) and [Fireman App](https://bell-kevin.github.io/firemanApp/).
 
-I work in Go, TypeScript, Python, C, JavaScript and SQL. I love free/libre open-source software, and I'm open to collaborating on almost anything.
+I love free/libre open-source software, and I'm open to collaborating on almost anything.
 
 The views here are my own and don't represent the Department of Defense.
 
