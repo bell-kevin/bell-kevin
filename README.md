@@ -1,4 +1,4 @@
-I'm a computer scientist with a master's degree from Weber State University. I build free and open-source software, from a private AI workspace on my own hardware to apps that run entirely in your browser.
+Try a few in your browser: [Ten Thousand](https://bell-kevin.github.io/ten-thousand/), [Nod Along](https://bell-kevin.github.io/nod-along/) and [Fireman App](https://bell-kevin.github.io/firemanApp/).
 
 I work in Go, TypeScript, Python, C, JavaScript and SQL. I love free/libre open-source software, and I'm open to collaborating on almost anything.
 
