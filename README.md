@@ -1,7 +1,5 @@
 I love free/libre open-source software, and I'm open to collaborating on almost anything.
 
-The views here are my own.
-
 <!--
 <h3 align="center">I'm a graduate student!</h3>
 -->
